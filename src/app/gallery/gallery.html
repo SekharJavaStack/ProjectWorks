@@ -1,0 +1,9 @@
+<div class="gallery-container">
+  <h2>📸 Local Image Gallery</h2>
+  <div class="grid">
+    <div *ngFor="let img of images" class="card">
+      <img [src]="img.url" [alt]="img.title">
+      <p>{{ img.title }}</p>
+    </div>
+  </div>
+</div>
